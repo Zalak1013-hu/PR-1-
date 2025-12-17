@@ -1,0 +1,16 @@
+.about .about-contact span::after,
+.services .services-contact span::after,
+.Choose .Choose-contact span::after,
+.portfolio .portfolio-contact span::after,
+.Team .Team-contact span::after,
+.Testimonials .Testimonials-contact span::after,
+.Connect .Connect-contact span::after{
+    content: '';
+    height: 1px;
+    width: 45px;
+    background-color: #626262;
+    position: absolute;
+    left: 50%;
+    bottom: 0%;
+    transform: translateX(-50%);
+}
